@@ -1,0 +1,6 @@
+Coloque aqui os 4 jars do seu pack, com ESTES nomes:
+  _JRMCore-v1_3_51.jar
+  DragonBlockC-v1_4_85.jar
+  JBRA-Client-v1_6_52.jar
+  DBCAdditions-1_8_10.jar
+Estes jars NAO sao seus para distribuir: mantenha o repositorio PRIVADO.

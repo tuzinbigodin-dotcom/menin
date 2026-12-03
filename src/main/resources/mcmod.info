@@ -1,0 +1,11 @@
+[
+  {
+    "modid": "${modId}",
+    "name": "${modName}",
+    "description": "Pre-requisitos de progressao: God Form (SSJ4), Beast (Ultra Instinct 3) e God of Destruction (Beast).",
+    "version": "${modVersion}",
+    "mcversion": "${minecraftVersion}",
+    "authorList": [],
+    "dependencies": []
+  }
+]
